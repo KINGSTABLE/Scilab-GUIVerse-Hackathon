@@ -1,0 +1,6 @@
+# Runtime exports from the app (sample copies live in sample_outputs/)
+results/
+
+# Scilab temp files
+*.log
+scilab.hist
