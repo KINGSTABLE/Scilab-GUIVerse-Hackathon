@@ -100,7 +100,10 @@ live redraw via `drawlater`/`drawnow`.
 
 ## Demo Video
 
-*(≤ 2 minutes)* — **[link to be added]**
+*(1 min 08 s)* — [`demo/demo_video.mp4`](demo/demo_video.mp4) — a screen
+recording of the app in action: sweeping the forcing frequency into
+resonance, taming the peak with damping, touring the scenario presets and
+exporting results.
 
 ---
 
